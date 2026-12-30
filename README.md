@@ -151,3 +151,5 @@ bakuservis/
 - E-poçt/SMS ilə giriş təsdiqi (2FA) admin panel üçün.
 
 Hazır olduqda bunlardan hər hansını əlavə etməyimi istəsəniz, deyin.
+#   h u g u - s e r v i s s  
+ 
